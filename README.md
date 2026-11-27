@@ -3,7 +3,7 @@ Music Wave is a responsive music web application featuring user authentication, 
 
 # 🎵 Music Wave
 
-Music Wave is a responsive music streaming web application built using HTML, CSS, and JavaScript. The project provides playlist exploration, artist pages, login/signup authentication flow, and a modern music website interface.
+Music Wave is a responsive music streaming web application built using HTML, CSS, and JavaScript. The project provides playlist exploration, artist pages, smooth transition, login/signup authentication flow, and a modern music website interface.
 
 ---
 
